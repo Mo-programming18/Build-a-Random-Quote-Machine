@@ -1,0 +1,14 @@
+# Netlify build configuration for the Vite + React Random Quote Machine.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 5 requires Node 18+. Pin a modern LTS for reproducible builds.
+  NODE_VERSION = "20"
+
+# Single-page app: serve index.html for any route so deep links don't 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
