@@ -1,0 +1,107 @@
+/* Full-viewport stage that keeps #quote-box horizontally (and vertically)
+   centered — satisfies User Story #11. */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.quote-box {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 44px 48px 28px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  transition: color 0.8s ease;
+}
+
+.quote-content {
+  transition: color 0.8s ease;
+}
+
+.text {
+  position: relative;
+  font-size: 1.75rem;
+  font-weight: 500;
+  text-align: center;
+  margin: 0 0 18px;
+  line-height: 1.35;
+}
+
+.quote-mark {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-right: 6px;
+  vertical-align: -0.35rem;
+}
+
+.author {
+  text-align: right;
+  font-style: italic;
+  font-size: 1.1rem;
+  margin: 0 0 26px;
+  opacity: 0.9;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.1s ease, opacity 0.2s ease, background-color 0.8s ease;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.tweet {
+  min-width: 44px;
+}
+
+.new-quote {
+  margin-left: auto;
+}
+
+.footer {
+  margin-top: 22px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer span {
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .quote-box {
+    padding: 32px 24px 22px;
+  }
+
+  .text {
+    font-size: 1.4rem;
+  }
+}
